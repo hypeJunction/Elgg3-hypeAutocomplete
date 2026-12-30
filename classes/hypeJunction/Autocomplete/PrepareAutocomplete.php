@@ -25,7 +25,7 @@ class PrepareAutocomplete {
 		}
 
 		$config = (array) elgg_extract('config', $vars, []);
-		unset(elgg_get_config('/* FIXME: specify config key */'));
+		unset($vars['config']);
 
 		if (!isset($config['placeholder'])) {
 			$placeholder = elgg_extract('placeholder', $vars);
