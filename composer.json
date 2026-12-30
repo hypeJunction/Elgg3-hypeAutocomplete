@@ -17,7 +17,7 @@
 		}
 	],
 	"extra": {
-		"installer-name": "hypeAutocomplete",
+		"installer-name": "hypeautocomplete",
 		"elgg-plugin": {
 			"id": "hypeautocomplete"
 		}
